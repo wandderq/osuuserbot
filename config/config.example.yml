@@ -1,0 +1,24 @@
+telegram:
+  api:
+    id: telegram_api_id
+    hash: telegram_api_hash
+    token: telegram_bot_token
+
+  proxy:
+    enabled: true
+    server: proxy_server
+    port: proxy_port
+    secret: proxy_secret
+    connection: proxy_connection
+
+
+osu:
+  api:
+    id: osu_client_id
+    secret: osu_client_secret
+
+  limiter:
+    max_rate: 20
+    ttl_cache_ttl: 300
+    ttl_cache_size: 1000
+

@@ -99,7 +99,7 @@ uv.lock
 # IDE
 .vscode/
 
-
 # osuuserbot
-/bot/
-config.toml
+/config/config.yml
+/data/
+/logs/
